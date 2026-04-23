@@ -1,0 +1,26 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+boto3
+psycopg2-binary
+geoip2
+mediapipe==0.10.14
+opencv-python-headless
+pillow
+pillow-heif
+email-validator
+pydantic[email]
+dnspython
+apscheduler
+stripe
+python-dotenv
+requests
+
+# Age screening (optional — install on inference hosts only)
+# insightface
+# onnxruntime           # CPU
+# onnxruntime-gpu       # GPU
